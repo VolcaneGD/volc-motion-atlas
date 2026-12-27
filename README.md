@@ -2,7 +2,7 @@
 
 動画から必要なコマを選び、ゲーム用のスプライトシートや連番画像を書き出す Windows アプリです。個人・商用とも無料です。素材の利用権はご自身で確認してください。
 
-**[Windows x64 公開βをダウンロード](https://github.com/VolcaneGD/volc-motion-atlas/releases/tag/v0.1.0-beta.1)** ・ [製品ページ](https://volcane.pages.dev/volc-motion-atlas/)
+**[Windows x64 公開βをダウンロード](https://github.com/VolcaneGD/volc-motion-atlas/releases/tag/v0.1.1-beta.2)** ・ [製品ページ](https://volcane.pages.dev/volc-motion-atlas/)
 
 ## 使い方を選ぶ
 
@@ -24,9 +24,13 @@ https://github.com/VolcaneGD/volc-motion-atlas/blob/main/manual/AGENT.md
 元の動画や既存の出力は変更せず、コマ数、シートの寸法、表示時間の合計を報告してください。
 ```
 
-## 0.1.0 公開β 1
+## 0.1.1 公開β 2
 
-1. 通常は `VMA-0.1.0-x64-setup.exe` を選びます。同じ内容の MSI もあります。両方の導入は不要です。ポータブル版は ZIP 全体を書き込み可能な新しいフォルダーに展開し、`vma-desktop.exe` を起動します。GitHub が自動生成する Source code にはアプリは入っていません。
+設定の「ヘルプ」からマニュアルを開けます。オフラインでもコマンド例を確認できます。CLI では `vma-runtime.exe -h` または `--help` で使い方を表示できます。
+
+0.1.0 から更新する場合は作業を保存し、アプリを終了してから新しいインストーラーを実行してください。
+
+1. 通常は `VMA-0.1.1-x64-setup.exe` を選びます。同じ内容の MSI もあります。両方の導入は不要です。ポータブル版は ZIP 全体を書き込み可能な新しいフォルダーに展開し、`vma-desktop.exe` を起動します。GitHub が自動生成する Source code にはアプリは入っていません。
 2. 「設定」→「FFmpeg」で外部 FFmpeg 8.1 の Windows x64 共有 DLL を設定します。動画処理に必要です。設定からの取得は第三者の GitHub 配布元に接続します。互換 DLL の手動指定も可能です。
 3. 動画を開き、範囲や取り出す間隔を指定します。不要なコマを除外し、プレビューを確認して、PNG または可逆 WebP と `frames.json` を書き出します。
 4. 編集を続けるときは元動画と `.vma` の両方を保管してください。プロジェクトは元動画を参照します。更新前にバックアップし、アプリを終了してください。

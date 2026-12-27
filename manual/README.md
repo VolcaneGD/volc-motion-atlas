@@ -1,6 +1,8 @@
 # 画面で使う VOLC Motion Atlas
 
-Windows x64 公開β 1（0.1.0） · [配布案内](../README.md) · [PowerShell](CLI.md) · [AI・SSH](AGENT.md)
+Windows x64 公開β 2（0.1.1） · [配布案内](../README.md) · [PowerShell](CLI.md) · [AI・SSH](AGENT.md)
+
+設定の「ヘルプ」からマニュアルを開けます。オフラインでもコマンド例を確認できます。CLI では `vma-runtime.exe -h` または `--help` で使い方を表示できます。
 
 **最初の目標は、1秒の動画から12コマを取り出して1枚の画像にすることです。** このように画像を並べたものをスプライトシートと呼びます。コマンド入力は不要です。
 
@@ -16,7 +18,7 @@ Windows x64 公開β 1（0.1.0） · [配布案内](../README.md) · [PowerShell
 | MSI | MSIで管理するときに選びます。EXEと両方入れる必要はありません。 |
 | ポータブル ZIP | **全体を**書き込み可能な新しいフォルダーに展開し、`vma-desktop.exe` を起動します。`vma-runtime.exe` と `vma-portable.flag` は同じ場所に残します。 |
 
-Windows の発行元署名はありません。警告が出たら[公式リリース](https://github.com/VolcaneGD/volc-motion-atlas/releases/tag/v0.1.0-beta.1)の取得元と SHA256SUMS を確認し、不一致なら実行しないでください。GitHub の Source code はアプリ本体を含みません。
+Windows の発行元署名はありません。警告が出たら[公式リリース](https://github.com/VolcaneGD/volc-motion-atlas/releases/tag/v0.1.1-beta.2)の取得元と SHA256SUMS を確認し、不一致なら実行しないでください。GitHub の Source code はアプリ本体を含みません。
 
 ## 2　動画を読めるようにする
 

@@ -1,4 +1,4 @@
-"""VMA 0.1.0 example. Use only a trusted executable and FFmpeg DLL directory."""
+"""VMA 0.1.1 example. Use only a trusted executable and FFmpeg DLL directory."""
 import argparse
 import json
 from pathlib import Path

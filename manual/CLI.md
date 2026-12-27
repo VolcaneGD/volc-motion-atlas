@@ -1,6 +1,6 @@
 # PowerShell から VMA を使う
 
-Windows x64 公開β 1（0.1.0） · [画面の操作](README.md) · [エージェント用の実行例と判定表](AGENT.md)
+Windows x64 公開β 2（0.1.1） · [画面の操作](README.md) · [エージェント用の実行例と判定表](AGENT.md)
 
 動画を1本指定すると、**新しいフォルダーにシート画像と frames.json** を作ります。GUI を起動しておく必要はありません。起動中の GUI の編集状態は読みません。以下の例は同じ PowerShell で上から順に実行します。
 
@@ -27,12 +27,12 @@ Test-Path -LiteralPath $vma -PathType Leaf
 & $vma discover
 ```
 
-0.1.0 の `--help` は使用法を標準エラーに表示して **終了コード2** を返します。動作判定には次の `probe` を使います。`discover` は PATH などの登録先をファイル名で探します。`not_detected` でも、フォルダーを直接指定すれば使える場合があります。
+0.1.1 は `-h` と `--help` で使用例を標準出力に表示し、**終了コード0** を返します。旧版 0.1.0 の `--help` は終了コード2です。動作判定には次の `probe` を使います。`discover` は PATH などの登録先をファイル名で探します。`not_detected` でも、フォルダーを直接指定すれば使える場合があります。
 
 <a id="ffmpeg"></a>
 ## 2　FFmpeg の DLL フォルダーを指定する
 
-[GUI で導入](README.md)したインストーラー版と**同じユーザー**なら、設定済みのパスを次のように読み取れます。0.1.0 の保存場所を使った例です。設定ファイルを書き換える必要はありません。
+[GUI で導入](README.md)したインストーラー版と**同じユーザー**なら、設定済みのパスを次のように読み取れます。0.1.1 の保存場所を使った例です。設定ファイルを書き換える必要はありません。
 
 ```powershell
 $config = Join-Path $env:APPDATA 'com.volc.motionatlas\runtime.json'

@@ -1,6 +1,6 @@
 # AI エージェント・SSH から VMA を使う
 
-Windows x64 公開β 1（0.1.0） · [GUI](README.md) · [CLI の構文と全オプション](CLI.md) · [Python 実行例](sample/export.py)
+Windows x64 公開β 2（0.1.1） · [GUI](README.md) · [CLI の構文と全オプション](CLI.md) · [Python 実行例](sample/export.py)
 
 **実行するのは `vma-runtime.exe` です。** Windows 側でローカルプロセスを起動できるエージェントが対象です。CLI は1回の呼び出しで1本の動画を処理します。専用 MCP サーバーや、既に開いている GUI の遠隔操作は必要ありません。CLI では `.vma` プロジェクトを読み込みません。
 
@@ -22,7 +22,7 @@ Test-Path -LiteralPath $vma -PathType Leaf
 ```
 
 - **True**　[同じユーザーの設定から DLL フォルダーを確認](CLI.md#ffmpeg)できます。
-- **False / アクセス拒否**　他のユーザーの AppData を開放したり、管理者権限で起動したりしません。実行を許可された場所に[公式ポータブル版](https://github.com/VolcaneGD/volc-motion-atlas/releases/tag/v0.1.0-beta.1)を全体展開します。既に展開済みなら再利用します。ダウンロードや導入は依頼の権限内で行い、ZIP の SHA-256 を公式の SHA256SUMS と照合します。
+- **False / アクセス拒否**　他のユーザーの AppData を開放したり、管理者権限で起動したりしません。実行を許可された場所に[公式ポータブル版](https://github.com/VolcaneGD/volc-motion-atlas/releases/tag/v0.1.1-beta.2)を全体展開します。既に展開済みなら再利用します。ダウンロードや導入は依頼の権限内で行い、ZIP の SHA-256 を公式の SHA256SUMS と照合します。
 - **FFmpeg が別アカウントにしかない**　実行ユーザーで VMA の「設定」→「FFmpeg」→「FFmpegを導入」を使うか、許可された場所に信頼できる [8.1.3 x64 LGPL 共有版](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-30-12-45) を用意します。VMA の自動導入対象は `ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1.zip`、SHA-256 は `ee25bbe9f737686b2184ff119cada3f3db3371e73d9a5839c63feaee84537d4e` です。異なる版の DLL を混ぜないでください。
 - **信頼の確認**　DLL は実行コードです。`discover` が返した未知の候補を片端から `probe` しないでください。第三者が書き換えられる場所にある実行ファイルや DLL を無条件に使わないでください。
 
@@ -97,7 +97,7 @@ CLI の標準出力を UTF-8 の JSON として読み、標準エラーと分け
 | `inspect` | `video_stream_found` | 映像ストリームを検出。コマ数やデコード成功の保証はない。 |
 | `export` | `exported` | `frames` は枚数。`processing_backend` は実際のデコード方式。画像と JSON も確認する。 |
 
-0.1.0 では `probe` と `inspect` は異常の JSON でも終了コード0の場合があります。`export` の処理失敗は1、使用法表示（`--help` を含む）は2です。内部ワーカーの監視時間は probe・inspect が10秒、export が120秒です。呼び出し側は起動や保存の余裕も確保します。
+0.1.1 では `probe` と `inspect` は異常の JSON でも終了コード0の場合があります。`export` の処理失敗は1、引数の誤りは2です。`-h` と `--help` は0で、出力は通常のテキストです。内部ワーカーの監視時間は probe・inspect が10秒、export が120秒です。呼び出し側は起動や保存の余裕も確保します。
 
 ### frames.json の読み方
 
