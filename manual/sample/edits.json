@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "crop": null,
+  "rotation": 0,
+  "flipHorizontal": true,
+  "flipVertical": false,
+  "size": {"width": 128, "height": 128},
+  "key": null
+}

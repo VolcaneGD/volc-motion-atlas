@@ -1,0 +1,124 @@
+{
+  "frames": [
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 0,
+      "source_time_us": 0,
+      "width": 256,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "duration_us": 83334,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 1,
+      "source_time_us": 83333,
+      "width": 256,
+      "x": 256,
+      "y": 0
+    },
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 2,
+      "source_time_us": 166667,
+      "width": 256,
+      "x": 512,
+      "y": 0
+    },
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 3,
+      "source_time_us": 250000,
+      "width": 256,
+      "x": 768,
+      "y": 0
+    },
+    {
+      "duration_us": 83334,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 4,
+      "source_time_us": 333333,
+      "width": 256,
+      "x": 0,
+      "y": 256
+    },
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 5,
+      "source_time_us": 416667,
+      "width": 256,
+      "x": 256,
+      "y": 256
+    },
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 6,
+      "source_time_us": 500000,
+      "width": 256,
+      "x": 512,
+      "y": 256
+    },
+    {
+      "duration_us": 83334,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 7,
+      "source_time_us": 583333,
+      "width": 256,
+      "x": 768,
+      "y": 256
+    },
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 8,
+      "source_time_us": 666667,
+      "width": 256,
+      "x": 0,
+      "y": 512
+    },
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 9,
+      "source_time_us": 750000,
+      "width": 256,
+      "x": 256,
+      "y": 512
+    },
+    {
+      "duration_us": 83334,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 10,
+      "source_time_us": 833333,
+      "width": 256,
+      "x": 512,
+      "y": 512
+    },
+    {
+      "duration_us": 83333,
+      "file": "sheet.png",
+      "height": 256,
+      "index": 11,
+      "source_time_us": 916667,
+      "width": 256,
+      "x": 768,
+      "y": 512
+    }
+  ]
+}

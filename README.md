@@ -4,6 +4,26 @@
 
 **[Windows x64 公開βをダウンロード](https://github.com/VolcaneGD/volc-motion-atlas/releases/tag/v0.1.0-beta.1)** ・ [製品ページ](https://volcane.pages.dev/volc-motion-atlas/)
 
+## 使い方を選ぶ
+
+| やりたいこと | マニュアル |
+| --- | --- |
+| 動画を開いて画像を書き出す | [画面で操作する・スクリーンショット付き](manual/README.md) |
+| コマンドをコピーして試す | [PowerShell 入門・CLI 全オプション](manual/CLI.md) |
+| AI・SSH・バッチで自動化する | [エージェント向け手順・成功判定・エラー対処](manual/AGENT.md) |
+
+**動作確認用**　[1秒の動画](https://raw.githubusercontent.com/VolcaneGD/volc-motion-atlas/main/manual/sample/jump.mp4) → [完成したシート](manual/sample/sheet.png) と [フレーム情報](manual/sample/frames.json)
+
+[マニュアル・画像・サンプル一式を ZIP で保存](https://github.com/VolcaneGD/volc-motion-atlas/archive/refs/heads/main.zip)できます。展開後は `manual/README.md` から読み始めてください。この ZIP にアプリ本体は含まれません。
+
+エージェントに渡すときは、下の文章をコピーしてください。
+
+```text
+https://github.com/VolcaneGD/volc-motion-atlas/blob/main/manual/AGENT.md
+この手順に沿って、まず VMA の CLI でサンプル動画を3行4列のPNGに変換してください。
+元の動画や既存の出力は変更せず、コマ数、シートの寸法、表示時間の合計を報告してください。
+```
+
 ## 0.1.0 公開β 1
 
 1. 通常は `VMA-0.1.0-x64-setup.exe` を選びます。同じ内容の MSI もあります。両方の導入は不要です。ポータブル版は ZIP 全体を書き込み可能な新しいフォルダーに展開し、`vma-desktop.exe` を起動します。GitHub が自動生成する Source code にはアプリは入っていません。
